@@ -1,2 +1,2 @@
 // Antonio Bonds II
-// Comp 267 Milestone project 4
+// Comp 322 Milestone project 4
